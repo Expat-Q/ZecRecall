@@ -4,7 +4,7 @@
 **Category:** Developer Tools & Infrastructure (Zcash Build Weekend 2026)
 
 ## 1. Team
-- Name: Expat-Q
+- Name: lagoke10
 - Role: Product architecture, Zcash protocol research, full-stack engineering, and testing *(AI-assisted development with Antigravity under participant direction; all consensus parameters, diagnostic rules, and tests were reviewed and verified locally.)*
 
 ## 2. Project Description
